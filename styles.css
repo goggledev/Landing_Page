@@ -2,7 +2,6 @@ body {
     display: flex;
     flex-direction: column;
     height: 100vh;
-    gap: 50px;
 }
 
 ul {
@@ -120,4 +119,23 @@ button {
 .textb2{
     width: 140px;
     text-align: center;
+}
+
+.blockthree {
+    display: flex;
+    flex-direction: column;
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+}
+
+.quote {
+    align-self: center;
+    font-style: italic;
+    width: 780px;
+    text-align: left;
+}
+
+.author {
+    margin-left: 750px;
 }
