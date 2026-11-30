@@ -1,7 +1,6 @@
 body {
     display: flex;
     flex-direction: column;
-    height: 100vh;
 }
 
 ul {
@@ -127,6 +126,7 @@ button {
     background-color: #E5E7EB;
     font-size: 36px;
     color: #1F2937;
+    padding: 50px;
 }
 
 .quote {
@@ -139,3 +139,8 @@ button {
 .author {
     margin-left: 750px;
 }
+
+.blockfour {
+    display: flex;
+}
+
