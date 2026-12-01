@@ -2,6 +2,7 @@ body {
     display: flex;
     flex-direction: column;
     font-family: Roboto, 'Helvetica Neue', sans-serif;
+    height: 100vh;
 }
 
 ul {
@@ -22,6 +23,7 @@ button {
     background-color: #3882F6;
     color: white;
     border-radius: 8px;
+    font-size: 20px;
     border-color: #1F2937;
     justify-items: center;
     align-items:center;
@@ -68,10 +70,12 @@ button {
 .herotextb1 {
     color: #F9FAF8;
     font-size: 48px;
+    font-weight: 900px;
     flex-wrap: wrap;
 }
 
 .subtextb1 {
+    font-size: 18px;
     color: #E5E7EB;
     flex-wrap: wrap;
 }
@@ -133,22 +137,27 @@ button {
 .quote {
     align-self: center;
     font-style: italic;
+    font-size: 36px;
+    font-weight: 300;
     width: 780px;
     text-align: left;
 }
 
 .author {
-    margin-left: 750px;
+    align-self: flex-end;
+    padding-right: 50px;
 }
 
 .blockfour {
     display: flex;
     justify-content: center;
     padding: 50px;
+    flex-shrink: 0;
 }
 
 .b4container {
     display: flex;
+    align-items: center;
     padding: 45px;
     padding-right: 75px;
     padding-left: 75px;
@@ -166,6 +175,7 @@ button {
 }
 
 .calltoaction{
+    font-size: 36px;
     font-weight: 900;
 }
 
