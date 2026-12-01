@@ -3,6 +3,7 @@ body {
     flex-direction: column;
     font-family: Roboto, 'Helvetica Neue', sans-serif;
     height: 100vh;
+    margin: 0;
 }
 
 ul {
@@ -10,7 +11,7 @@ ul {
     list-style: none;
     padding: 0;
     margin: 0;
-    gap: 10px;
+    gap: 20px;
 }
 
 ul li a{
@@ -36,10 +37,7 @@ button {
     display: flex;
     flex-direction: column;
     background-color: #1F2937;
-    padding-left: 175px;
-    padding-right: 175px;
-    padding-bottom: 75px;
-    padding-top: 25px;
+    padding: 25px 175px 100px 175px;
     gap: 50px;
     flex-grow: 1;
 
@@ -48,16 +46,20 @@ button {
 .logo{
     font-size: 24px;
     color: #F9FAF8;
+    font-weight: 600;
 }
 
 .header {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 680px;
 }
 
 .contentimg{
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 250px;
+    padding-top: 75px;
 }
 
 .contentb1{
@@ -83,14 +85,14 @@ button {
 
 .placeholderb1 {
     color: #F9FAF8;
-    background-color: gray;
-    padding: 100px;
+    background-color: #5f6570;
+    padding: 100px 150px 100px;
 }
 
 .blocktwo {
     display: flex;
     flex-direction: column;
-    padding: 50px;
+    padding: 100px;
     flex-grow: 1;
 }
 
@@ -132,7 +134,7 @@ button {
     background-color: #E5E7EB;
     font-size: 36px;
     color: #1F2937;
-    padding: 50px;
+    padding: 150px;
 }
 
 .quote {
@@ -152,19 +154,17 @@ button {
 .blockfour {
     display: flex;
     justify-content: center;
-    padding: 50px;
+    padding: 150px;
     flex-shrink: 0;
 }
 
 .b4container {
     display: flex;
     align-items: center;
-    padding: 45px;
-    padding-right: 75px;
-    padding-left: 75px;
+    padding: 75px 150px 75px;
     background-color: #3882F6;
     border-radius: 8px;
-    gap: 250px;
+    gap: 300px;
 }
 
 .signupbutton {
