@@ -142,5 +142,30 @@ button {
 
 .blockfour {
     display: flex;
+    justify-content: center;
+    padding: 50px;
 }
 
+.b4container {
+    display: flex;
+    padding: 45px;
+    padding-right: 75px;
+    padding-left: 75px;
+    background-color: #3882F6;
+    border-radius: 8px;
+    gap: 250px;
+}
+
+.signupbutton {
+    border: 2px solid white;
+    padding-left: 15px;
+    padding-right: 20px;
+}
+
+.textcontent {
+    color: #E5E7EB;
+}
+
+.calltoaction{
+    font-weight: 900;
+}
